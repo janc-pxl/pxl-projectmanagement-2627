@@ -2,7 +2,7 @@
 publish: true
 title: 008 Oefeningen Agile Projectmanagement
 created: 2025-08-26T08:37:01.281Z
-modified: 2026-05-27T14:12:17.293Z
+modified: 2026-12-06T15:30:59.566Z
 ---
 
 | Projectmanagement | © Hogeschool PXL                                                                                                         |
@@ -18,13 +18,13 @@ modified: 2026-05-27T14:12:17.293Z
 
 # Oefening 1: User Stories schrijven als een pro
 
-![](https://i.imgur.com/WAhe8WH.png)
+![](https://i.imgur.com/AbWHoMz.png)
 
 ## Context
 
-Op https://10000stappen.gezondleven.be/ vind je een website van het Vlaams Instituut Gezond Leven.
+Op <https://www.vlaio.be/nl> vind je de website van VLAIO, het Agentschap Innoveren & Ondernemen van de Vlaamse overheid.
 
-Het idee achter het project '10.000 stappen' is eenvoudig: volwassenen voor wie de drempel naar sport te groot is, kunnen toch een actieve levensstijl opbouwen en gezondheidsvoordelen bekomen door dagelijks 10.000 stappen te zetten of 8000 stappen voor ouderen (>65 jaar).
+Het idee achter de site is eenvoudig: VLAIO wil voor ondernemers en bedrijven in Vlaanderen het centrale aanspreekpunt zijn. Ze vinden er op één plek informatie en advies over onder meer starten, financiering, groei en innovatie, digitalisering en duurzaamheid, en daarnaast subsidies voor opleiding, advies, investeringen en onderzoek & ontwikkeling
 
 ## User Stories
 
@@ -32,14 +32,20 @@ Om met deze oefening te starten dien je het begrip _"User Stories"_ goed te begr
 
 ## Praktisch
 
-Ga naar de website van 10.000 stappen en schrijf een 20-tal User Stories die je denkt dat men gebruikte om de website te ontwerpen.
+Ga naar de website vanVLAIO stappen en schrijf een 20-tal User Stories die je denkt dat men gebruikte om de website te ontwerpen.
 
 Als voorbeeld:
-![](https://i.imgur.com/OLqIj8C.png)
+![](https://i.imgur.com/E21Apuu.png)
 
-"**Als** bezoeker **wil ik** me aanmelden via Facebook **zodat ik** op mijn persoonlijke pagina van 10.000 stappen terecht kom"
+**User story 1: contact opnemen**
 
-Zoek nu op de hele website mogelijke stories (niet enkel op de "Aanmelden"-pagina).
+> **Als** ondernemer **wil ik** vanaf elke pagina snel zien hoe ik VLAIO kan bereiken, **zodat** ik meteen hulp krijg als ik met een vraag vastzit.
+
+**User story 2: op de hoogte blijven**
+
+> **Als** ondernemer **wil ik** VLAIO kunnen volgen op sociale media, **zodat** ik nieuws over subsidies en evenementen meekrijg zonder steeds de website te moeten bezoeken.
+
+Zoek nu op de hele website mogelijke stories .
 
 # Oefening 2: PlanITPoker voor storypunt inschattingen
 
